@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Database
+chroma_db/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+
+# Uploads
+uploads/
+
+# Logs
+*.loggit 

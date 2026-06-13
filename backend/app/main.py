@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.routes.upload import router as upload_router
 
 app = FastAPI(
-    title="Heliodor Contract Agent",
+    title="AI-Contract-Agent",
     version="1.0.0"
 )
 
@@ -24,5 +24,5 @@ app.include_router(upload_router)
 def health_check():
     return {
         "status": "running",
-        "message": "Heliodor Contract Agent API"
+        "message": "AI-Contract-Agent"
     }
